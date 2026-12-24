@@ -38,14 +38,14 @@ public class ProfessionalController {
     }
 
     @PostMapping
-    public ResponseEntity<Void> createProfessional(@NotNull @RequestBody ProfessionalDTORequest professionalDTORequest) {
-        professionalService.createProfessional(professionalDTORequest);
+    public ResponseEntity<Void> createProfessional(@NotNull @RequestBody ProfessionalDTORequest professional) {
+        professionalService.createProfessional(professional);
         return ResponseEntity.status(201).build();
     }
 
     @PatchMapping("/{professionalId}")
-    public ResponseEntity<Void> updateProfessional(@PathVariable Long professionalId, @NotNull @RequestBody ProfessionalDTORequest professionalDTORequest) {
-        professionalService.updateProfessional(professionalId, professionalDTORequest);
+    public ResponseEntity<Void> updateProfessional(@PathVariable Long professionalId, @NotNull @RequestBody ProfessionalDTORequest professional) {
+        professionalService.updateProfessional(professionalId, professional);
         return ResponseEntity.status(200).build();
     }
 

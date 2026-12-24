@@ -1,6 +1,5 @@
 package br.com.espacoautoestima.schedulling.application.adapters.dto.procedure;
 
-import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.validation.constraints.NotBlank;
 import lombok.AllArgsConstructor;

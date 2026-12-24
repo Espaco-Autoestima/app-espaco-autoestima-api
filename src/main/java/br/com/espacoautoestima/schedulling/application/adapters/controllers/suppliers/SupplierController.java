@@ -38,14 +38,14 @@ public class SupplierController {
     }
 
     @PostMapping
-    public ResponseEntity<Void> createSupplier(@NotNull @RequestBody SupplierDTORequest supplierDTORequest) {
-        supplierService.createSupplier(supplierDTORequest);
+    public ResponseEntity<Void> createSupplier(@NotNull @RequestBody SupplierDTORequest supplier) {
+        supplierService.createSupplier(supplier);
         return ResponseEntity.status(200).build();
     }
 
     @PatchMapping("/{supplierId}")
-    public ResponseEntity<Void> updateSupplier(@PathVariable Long supplierId, @NotNull @RequestBody SupplierDTORequest supplierDTORequest) {
-        supplierService.updateSupplier(supplierId, supplierDTORequest);
+    public ResponseEntity<Void> updateSupplier(@PathVariable Long supplierId, @NotNull @RequestBody SupplierDTORequest supplier) {
+        supplierService.updateSupplier(supplierId, supplier);
         return ResponseEntity.status(200).build();
     }
 
